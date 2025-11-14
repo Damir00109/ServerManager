@@ -1,0 +1,6 @@
+[submodule "packs_selector"]
+	path = packs_selector
+	url = https://github.com/Damir00109/Packs-Selector
+[submodule "server_settings"]
+	path = server_settings
+	url = https://github.com/Damir00109/Server-Settings
